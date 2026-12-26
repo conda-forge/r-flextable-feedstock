@@ -3,7 +3,7 @@
 
 package:
   name: r-flextable
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f9a754438041fe9e95e77b323b2789c0606cc156694e1c072ac282c2e6c0572e
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
